@@ -1,0 +1,45 @@
+# --- Panzer General game data: never commit, never redistribute ------------
+DAT/
+EXE/
+SOUND/
+SCNBRIEF/
+SAVES/
+LIB/
+ICONS/
+NUPL/
+*.SCN
+*.scn
+*.SET
+*.STM
+*.EQP
+*.eqp
+*.SHP
+*.shp
+PANZER.EXE
+*.bak
+*.BAK
+
+# --- third-party DOS utilities (download them yourself) --------------------
+assets/tools/
+CWSDPMI.EXE
+UNSHP.EXE
+MAKSHP.EXE
+NUPLIT.EXE
+DOSBox/
+
+# --- build output ----------------------------------------------------------
+build/
+dist/
+*.spec
+__pycache__/
+*.py[cod]
+
+# --- local Python installs -------------------------------------------------
+Python/
+.venv/
+venv/
+env/
+
+# --- local settings --------------------------------------------------------
+pgeditor.ini
+*.log
